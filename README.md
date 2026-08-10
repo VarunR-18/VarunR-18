@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Varun Rajkumar</h1>
+<h1 align="center">Hi, I'm Varun Rajkumar</h1>
 <h3 align="center">Math & CS student exploring quant finance, robotics and aerospace</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" /> </p>
