@@ -1,5 +1,5 @@
-<h1 align="center">Hi, I'm Varun Rajkumar</h1>
-<h3 align="center">Math & CS student exploring quant finance, robotics and aerospace</h3>
+<h1 align="center">Hi, I'm Varun</h1>
+<h3 align="center">Currently a Math & CS student exploring quant finance, robotics and aerospace</h3>
 
 - 🎓 Studying **Mathematics & Computer Science** at **École Polytechnique Paris**
 - 🎯 Exploring roles in **quant/fintech** (trading, strategy, product, ops) and **robotics/aerospace** — the intersection of hardware and software
