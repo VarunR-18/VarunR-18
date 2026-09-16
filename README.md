@@ -4,7 +4,7 @@
 - 🎓 Studying **Mathematics & Computer Science** at **École Polytechnique Paris**
 - 🎯 Exploring roles in **quant/fintech** (trading, strategy, product, ops) and **robotics/aerospace** — the intersection of hardware and software
 - 📈 Currently building:
-  - [**Football Premier League Predictor**](https://github.com/VarunR-18/Premier-League-26-27) — match/season ML predictor (Random Forest, Dixon-Coles) — match/season ML predictor (Random Forest, Dixon-Coles) with an EV/Kelly backtest against real bookmaker odds
+  - [**Football Premier League Predictor**](https://github.com/VarunR-18/Premier-League-Predictor-26-27-Season) — match/season ML predictor (Random Forest, Dixon-Coles) — match/season ML predictor (Random Forest, Dixon-Coles) with an EV/Kelly backtest against real bookmaker odds
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
