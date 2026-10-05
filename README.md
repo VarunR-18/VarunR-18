@@ -1,10 +1,10 @@
 <h1 align="center">Hi, I'm Varun</h1>
-<h3 align="center">Currently a Math & CS student exploring quant finance, robotics and aerospace</h3>
+<h3 align="center">Currently a Math & CS student interested in building end-to-end products</h3>
 
 - 🎓 Studying **Mathematics & Computer Science** at **École Polytechnique Paris**
-- 🎯 Exploring roles in **quant/fintech** (trading, strategy, product, ops) and **robotics/aerospace** — the intersection of hardware and software
+- 🎯 Exploring roles in **quant/fintech** (trading, strategy), and **robotics/aerospace** — the intersection of hardware and software
 - 📈 Currently building:
-  - [**Football Premier League Predictor**](https://github.com/VarunR-18/Premier-League-Predictor-26-27-Season) — match/season ML predictor (Random Forest, Dixon-Coles) — match/season ML predictor (Random Forest, Dixon-Coles) with an EV/Kelly backtest against real bookmaker odds
+  - [**Football Premier League Predictor**](https://github.com/VarunR-18/Premier-League-Predictor-26-27-Season) - match/season ML predictor (Random Forest, Dixon-Coles) with an EV/Kelly backtest against real bookmaker odds
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -17,6 +17,4 @@
 <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
 <a href="https://cplusplus.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cpp" width="40" height="40"/> </a>
 <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=YOUR_GITHUB_USERNAME&show_icons=true&locale=en&layout=compact" alt="top langs" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&locale=en" alt="stats" /></p>
+<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
