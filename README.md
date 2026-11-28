@@ -5,6 +5,7 @@
 - 🎯 Exploring roles in **quant/fintech** (trading, strategy), and **robotics/aerospace** — the intersection of hardware and software
 - 📈 Currently building:
   - [**Football Premier League Predictor**](https://github.com/VarunR-18/Premier-League-Predictor-26-27-Season) - match/season ML predictor (Random Forest, Dixon-Coles) with an EV/Kelly backtest against real bookmaker odds
+  - [**C++ Chess Bot] - University group project to build the best chess bot with weekly leaderboard rankings
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
